@@ -1,16 +1,66 @@
-## Hi there 👋
+# Steven Wager
 
-<!--
-**CyberSteveon/CyberSteveon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support Technician transitioning into **Cloud, Automation, and Software Engineering**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I work in Tier 2 IT support where I troubleshoot complex systems, support enterprise environments, and improve operational efficiency through automation.
+
+Outside of work, I build tools focused on:
+
+* Automation
+* System visibility
+* Security and configuration analysis
+
+Currently pursuing an **Accelerated Master’s in Software Engineering (WGU)** with a focus on cloud and backend development.
+
+---
+
+## Projects
+
+### Rust Config Checker CLI
+
+* Scans files and directories for potential secrets and insecure configurations
+* Built in Rust for performance and reliability
+* Demonstrates file traversal, filtering, and pattern detection
+
+🔗 https://github.com/CyberSteveon/config-checker-rs
+
+---
+
+### Windows Privacy & Setup Automation (PowerShell)
+
+* Automates Windows setup, configuration, and privacy hardening
+* Handles application installs, system settings, and service management
+* Designed for consistent machine provisioning
+
+🔗 https://github.com/CyberSteveon/windows-privacy-setup
+
+---
+
+## Tech Stack
+
+**Languages:**
+PowerShell, Rust, Python
+
+**Platforms & Tools:**
+Azure, AWS, Active Directory, Microsoft 365
+
+**Focus Areas:**
+Automation, Cloud, Backend Development
+
+---
+
+## Current Focus
+
+* Expanding Rust development skills
+* Building automation and CLI tools
+* Learning cloud and backend systems
+
+---
+
+## Connect
+
+* LinkedIn: https://linkedin.com/in/cybersteveon
