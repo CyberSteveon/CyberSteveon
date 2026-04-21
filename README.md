@@ -20,6 +20,17 @@ Currently pursuing an **Accelerated Master’s in Software Engineering (WGU)** w
 
 ## Projects
 
+### Local Rust Security Scanner (SecurelyScoped)
+
+* Secrets detection via Gitleaks integration
+* Static analysis via Semgrep integration
+* Custom pattern matching for AD/SCCM and SAP environments
+* File system scanning with allowlist-based filtering
+* Severity classification — Minimal, Low, Medium, High, Critical
+* Fully local — no cloud dependency, no telemetry
+
+🔗 https://github.com/CyberSteveon/SecurelyScoped/tree/master
+
 ### Rust Config Checker CLI
 
 * Scans files and directories for potential secrets and insecure configurations
@@ -44,7 +55,7 @@ Currently pursuing an **Accelerated Master’s in Software Engineering (WGU)** w
 
 * A repo to track progress with Python course and keep notes
 
-https://github.com/CyberSteveon/100-Days-of-Python
+🔗 https://github.com/CyberSteveon/100-Days-of-Python
 
 ---
 
