@@ -40,6 +40,14 @@ Currently pursuing an **Accelerated Master’s in Software Engineering (WGU)** w
 
 ---
 
+### 100-Days of code (Python)
+
+* A repo to track progress with Python course and keep notes
+
+https://github.com/CyberSteveon/100-Days-of-Python
+
+---
+
 ## Tech Stack
 
 **Languages:**
