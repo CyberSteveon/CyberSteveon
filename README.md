@@ -20,7 +20,7 @@ Currently pursuing an **Accelerated Master’s in Software Engineering (WGU)** w
 
 ## Projects
 
-### Local Rust Security Scanner (SecurelyScoped)
+### Local Rust Security Scanner (Leakline)
 
 * Secrets detection via Gitleaks integration
 * Static analysis via Semgrep integration
