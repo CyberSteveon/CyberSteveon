@@ -29,7 +29,7 @@ Currently pursuing an **Accelerated Master’s in Software Engineering (WGU)** w
 * Severity classification — Minimal, Low, Medium, High, Critical
 * Fully local — no cloud dependency, no telemetry
 
-🔗 https://github.com/CyberSteveon/SecurelyScoped/tree/master
+🔗 https://github.com/CyberSteveon/leakline
 
 ### Rust Config Checker CLI
 
